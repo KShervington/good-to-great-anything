@@ -1,6 +1,6 @@
 # Report page data schema
 
-`report-template.html` renders a guided walkthrough (one idea per screen, with a "Show all" switch to a single page) from one JSON object. Fill in only that object. Every field is optional except `subject`, `state` and `verdict.headline`. A missing field just hides its part of the page.
+`report-template.html.txt` (saved as `.html` when used) renders a guided walkthrough (one idea per screen, with a "Show all" switch to a single page) from one JSON object. Fill in only that object. Every field is optional except `subject`, `state` and `verdict.headline`. A missing field just hides its part of the page.
 
 ## Writing rules
 

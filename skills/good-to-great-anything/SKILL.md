@@ -190,7 +190,7 @@ Lead with the result, not the process. **Open the reply with a one-screen verdic
 ### Presenting the report
 
 A long markdown report is hard to take in, so present the deliverable as a guided web page:
-1. Copy `assets/report-template.html` (in this skill's folder) to a new file named after the subject, such as `linewright-good-to-great.html`.
+1. Copy `assets/report-template.html.txt` (in this skill's folder) to a new file named after the subject, ending in `.html`, such as `linewright-good-to-great.html`. The template is stored as `.txt` only so plugin uploaders accept it. The copy must end in `.html`.
 2. Replace only the JSON inside its `<script type="application/json" id="report-data">` block. Follow `assets/report-schema.md`. Use the same content and wording as the analysis, in short strings, with `[ASSUMPTION]` tags kept.
 3. Share the page the way the session allows: as an artifact if one can be published, otherwise as a file link. Still post the one-screen verdict as text in the reply.
 
