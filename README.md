@@ -98,8 +98,7 @@ The report page (v1.1) was added after the evaluation. It changes how the result
 | `skills/good-to-great-anything/SKILL.md` | The skill. |
 | `skills/good-to-great-anything/assets/report-template.html.txt` | The report page (stored as `.txt` for plugin uploaders; the skill saves it as `.html`). The skill fills in its JSON block. |
 | `skills/good-to-great-anything/assets/report-schema.md` | The JSON fields the page reads. |
-| `examples/linewright/` | A worked example: input, report page, markdown output and the page's data. |
-| `tools/build_report.py` | Rebuilds a report page from a JSON file: `python tools/build_report.py data.json out.html`. |
+| `examples/linewright/` | A worked example: input, markdown output and the report page's data. |
 
 ## Limits worth knowing
 
