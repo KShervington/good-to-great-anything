@@ -7,7 +7,7 @@ import re
 import sys
 from pathlib import Path
 
-TEMPLATE = Path(__file__).resolve().parent.parent / "skills" / "good-to-great-anything" / "assets" / "report-template.html"
+TEMPLATE = Path(__file__).resolve().parent.parent / "skills" / "good-to-great-anything" / "assets" / "report-template.html.txt"
 BLOCK = re.compile(r'(<script type="application/json" id="report-data">)\n.*?\n(</script>)', re.S)
 
 

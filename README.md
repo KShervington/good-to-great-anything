@@ -51,7 +51,6 @@ It works in two modes:
 [examples/linewright](examples/linewright) shows a full run on a fictional solo-founder desktop app:
 
 - [dossier.md](examples/linewright/dossier.md): the input, the founder's notes.
-- [report.html](examples/linewright/report.html): the guided report page. Download it and open it in a browser.
 - [output.md](examples/linewright/output.md): the same analysis as plain markdown.
 
 The verdict opens with:
@@ -97,7 +96,7 @@ The report page (v1.1) was added after the evaluation. It changes how the result
 | Path | What it is |
 |---|---|
 | `skills/good-to-great-anything/SKILL.md` | The skill. |
-| `skills/good-to-great-anything/assets/report-template.html` | The report page. The skill fills in its JSON block. |
+| `skills/good-to-great-anything/assets/report-template.html.txt` | The report page (stored as `.txt` for plugin uploaders; the skill saves it as `.html`). The skill fills in its JSON block. |
 | `skills/good-to-great-anything/assets/report-schema.md` | The JSON fields the page reads. |
 | `examples/linewright/` | A worked example: input, report page, markdown output and the page's data. |
 | `tools/build_report.py` | Rebuilds a report page from a JSON file: `python tools/build_report.py data.json out.html`. |
